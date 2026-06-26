@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Sincrono</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+     <form action="" method="POST">
+      <label form="usuario">Nombre de usuario:</label>
+      <input type="text" id="usuario" name="usuario" placeholder="5 a 10 caracteres" required minlength="5" maxlength="15" class="nom">
+      <br>
+      
+      <label for="edad">Edad:</label>
+      <input type="number" id="edad" name="edad" placeholder="18-99" required min="18" max="99" class="campo">
+      <br>
+
+      <label for="pais">País de residencia</label>
+      <select id="pais" name="pais" required>
+        <option value="">Selecciona un país....</option>
+        <option value="MX">México</option>
+        <option value="CO">Colombia</option>
+        <option value="AR">Argentina</option>
+      </select>
+
+      <p>Tipo de cuenta</p>
+      <input type="radio" id="cuenta-personal" name="tipo_cuenta" value="personal" required>
+      <label for="cuenta-personal">Personal</label>
+
+      <input type="radio" id="cuenta-empresa" name="tipo_cuenta" value="empresa">
+      <label for="cuenta-empresa">Empresarial</label>
+
+      <br><br>
+
+      <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+      <label for="terminos">Acepto los términos y condiciones de la plataforma</label>
+
+      <br><br>
+      <label for="comentarios">Comentarios o sugerencias:</label><br>
+      <textarea id="comentarios" name="comentarios" placeholder="Máximo 200 caracteres" maxlength="200"></textarea>
+
+      <br>
+      <button type="submit">Enviar formulario</button>
+      <script src="app.js"></script>
+    </form>
+    
+</body>
+</html>
